@@ -1,4 +1,3 @@
-Welcome to the Resume wiki!
 Deepan Muthuvairavan
 
 Scotland, United Kingdom | +44 07741328083 | deepan.redhat@gmail.com
